@@ -1,0 +1,62 @@
+Microsoft Windows [Version 10.0.26200.7462]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\abhis>gti init university-system
+'gti' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\abhis>git init university-system
+Reinitialized existing Git repository in C:/Users/abhis/university-system/.git/
+
+C:\Users\abhis>cd university-system
+
+C:\Users\abhis\university-system>git branch -M main
+
+C:\Users\abhis\university-system>git checkout -b feature-course
+Switched to a new branch 'feature-course'
+
+C:\Users\abhis\university-system>git checkout -b feature-course
+Switched to a new branch 'feature-course'
+
+C:\Users\abhis\university-system>git add .
+
+C:\Users\abhis\university-system>git commit -m "Added Course Registration feature"
+On branch feature-course
+
+Initial commit
+
+nothing to commit (create/copy files and use "git add" to track)
+
+C:\Users\abhis\university-system>git checkout main
+error: pathspec 'main' did not match any file(s) known to git
+
+C:\Users\abhis\university-system>git checkout -b feature-event
+Switched to a new branch 'feature-event'
+
+C:\Users\abhis\university-system>git add .
+
+C:\Users\abhis\university-system>git commit -m "Added Event Calendar feature"
+On branch feature-event
+
+Initial commit
+
+nothing to commit (create/copy files and use "git add" to track)
+
+C:\Users\abhis\university-system>git checkout main
+error: pathspec 'main' did not match any file(s) known to git
+
+C:\Users\abhis\university-system>git merge feature-course
+merge: feature-course - not something we can merge
+
+C:\Users\abhis\university-system>git merge feature-event
+merge: feature-event - not something we can merge
+
+C:\Users\abhis\university-system>git add conflicted-file.txt
+fatal: pathspec 'conflicted-file.txt' did not match any files
+
+C:\Users\abhis\university-system>git commit -m "Resolved merge conflict between Course Registration and Event Calendar
+On branch feature-event
+
+Initial commit
+
+nothing to commit (create/copy files and use "git add" to track)
